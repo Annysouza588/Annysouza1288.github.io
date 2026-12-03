@@ -1,0 +1,18 @@
+PORTFÓLIO DE ANNY SOUZA — SITE ESTÁTICO
+
+Arquivos:
+- index.html: site completo e responsivo
+- assets/: fotos fornecidas pela Anny
+
+PUBLICAR GRATUITAMENTE NO GITHUB PAGES:
+1. Crie uma conta em https://github.com/
+2. Crie um repositório público chamado anny-souza-portfolio
+3. Envie o index.html e a pasta assets (ou envie o ZIP e extraia antes de publicar).
+4. No repositório, abra Settings > Pages.
+5. Em Build and deployment, escolha Deploy from a branch.
+6. Selecione Branch: main e Folder: / (root), depois Save.
+7. Aguarde a publicação. O endereço gratuito ficará no formato:
+   https://SEU-USUARIO.github.io/anny-souza-portfolio/
+
+O endereço acima é um exemplo de formato, não um link já publicado.
+O GitHub Pages fornece um subdomínio gratuito github.io; domínio próprio .com.br geralmente é pago.
